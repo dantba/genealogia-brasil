@@ -107,6 +107,21 @@ O zero pode ser da busca, e não do livro. Quando você tem motivo para achar qu
 
 **Quando engana:** sem o ano aparece gente de outra época, então confira a data na página. Por período, fica de fora o registro que o site não datou: para esse, só dentro do filme. Sobrenome comum só rende dentro de um filme. E zero que você teve com filtro de ano, no passado, precisa ser refeito.
 
+### O registro pode estar na ficha de um parente
+O índice às vezes grava o ano ou um nome errado, e aí nenhuma busca por nome, lugar e década acha o registro. Mas alguém pode ter anexado esse registro a uma ficha da árvore coletiva.
+
+1. Na Árvore Familiar, abra a ficha do pai, da mãe, do sogro ou de um irmão de quem você procura. Vale até ficha que parece errada.
+2. Abra a aba **Fontes**. Clique no título de cada fonte para abrir: ela mostra as outras pessoas do registro, como filhos, genros e noras.
+3. A lista é longa? Role até o fim. As últimas fontes só aparecem depois de rolar.
+4. Achou o nome que interessa? Abra o link do registro e depois a imagem.
+5. Compare o ano e os nomes da imagem com os do índice, e anote a diferença no diário de buscas.
+
+**Exemplo inventado:** o casamento de Bento Jatobá não sai em busca nenhuma. Na ficha do pai dele há onze fontes. A quinta é um casamento em que Bento aparece como filho, com a data "1817". Na imagem, o ano é 1917, e a mãe, que o índice chama de Joana, é Josefa.
+
+**Quando engana:** fonte anexada não prova que a ficha está certa. Veja [a ficha já estava pronta](02-prova.md#a-ficha-já-estava-pronta-como-medir-o-que-ela-vale). No teste, a ficha onde o registro estava trazia o nome do pai trocado. E o que vale é a imagem: sem ela, continua **só índice**.
+
+Testado em 28/12/2026, uma vez: duas buscas por nome, lugar e década tinham dado zero para um casamento civil da década de 1920; ele estava entre as fontes da ficha do pai do noivo, com o século errado no índice. Dica de [dantba](https://github.com/dantba).
+
 ## O índice deste livro serve? Faça a conta
 Antes de aceitar um zero, veja quanto do livro está no índice:
 
@@ -179,6 +194,23 @@ A conta de cima mede o índice. Esta mede a **transcrição**, o texto que a bus
 2. Calcule a posição pela data e pule direto.
 3. Leia a margem: ela traz os nomes.
 4. O assento começa ou acaba no corte da página? Abra a imagem vizinha.
+
+### Filme com vários livros: ache onde cada um começa
+Um filme de cartório pode juntar dez ou mais livros, com milhares de imagens. Você tem o número do livro e da folha, tirados da margem de outro registro, e precisa chegar lá sem passar imagem por imagem.
+
+1. Abra o filme pelo número: `https://www.familysearch.org/search/film/NÚMERO`. Ele abre em grade, com as miniaturas.
+2. Para pular, ponha `&i=` no fim do endereço, com o número da imagem **menos um**: `&i=1499` abre a grade na imagem 1500.
+3. Procure na grade um cartão preto escrito "FIM" e, logo depois, duas ou três miniaturas com cadeado. É a troca de livro. A primeira miniatura com página depois delas é o começo do livro seguinte. Anote o número.
+4. Abra essa imagem com o botão "View single image" e leia o ano. Não é o livro que você quer? Pule para a troca seguinte.
+5. No livro certo, conte: cada imagem mostra o verso de uma folha e a frente da seguinte. A folha 22 fica umas 22 a 24 imagens depois do começo. O número da folha está impresso no canto de cima da página da direita.
+6. Leia a folha indicada e a página antes dela: "fls. 22" na margem pode ser o verso da 22.
+7. Letra miúda? O botão de baixar, com a seta para baixo, dá a página inteira em tamanho grande. Lê-se melhor do que aproximando na tela.
+
+**Exemplo inventado:** a margem do casamento de Rita Curió diz "faleceu, livro C-7, fls. 22". O filme de óbitos do cartório tem 3.000 imagens. Na grade, há um cartão "FIM" na imagem 1200 e outro na 1410. A imagem 1204 é de 1938, o ano da anotação: o livro é esse. A folha 22 está na imagem 1226, e o óbito da Rita, no verso.
+
+**Quando engana:** o cadeado no cartão de abertura não quer dizer livro fechado: as páginas seguintes podem abrir. Miniatura cinza pode ser só a grade carregando; espere antes de contar como troca de livro. Entre um livro e outro pode haver páginas de índice do livro anterior: abra uma para saber onde está. E o número do livro no cartório não é a ordem dele no filme: confira pelo ano.
+
+Testado em 28/12/2026, num filme de óbitos de registro civil da Paraíba, com 3.318 imagens e 16 livros: a folha anotada na margem de um casamento estava 14 imagens depois do começo do livro, e o óbito, que a busca por nome e o texto completo não achavam, estava no verso dela. Dica de [dantba](https://github.com/dantba).
 
 ### O índice no fim do livro
 Livro de cartório pode ter, nas últimas imagens, um índice por letra, com o número do registro e a folha. Serve para saber em minutos se um nome está no livro, quando a transcrição automática erra muito.
