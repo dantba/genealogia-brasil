@@ -196,7 +196,7 @@ A conta de cima mede o índice. Esta mede a **transcrição**, o texto que a bus
 4. O assento começa ou acaba no corte da página? Abra a imagem vizinha.
 
 ### Filme com vários livros: ache onde cada um começa
-Um filme de cartório pode juntar dez ou mais livros, com milhares de imagens. Você tem o número do livro e da folha, tirados da margem de outro registro, e precisa chegar lá sem passar imagem por imagem.
+Um filme de cartório pode juntar dez ou mais livros, com milhares de imagens. Você tem o número do livro e da folha, tirados da margem de outro registro (caminho 115 de [caminhos](01-caminhos.md), do [PR 114](https://github.com/jotage0410/genealogia-brasil/pull/114)), e precisa chegar lá sem passar imagem por imagem.
 
 1. Abra o filme pelo número: `https://www.familysearch.org/search/film/NÚMERO`. Ele abre em grade, com as miniaturas.
 2. Para pular, ponha `&i=` no fim do endereço, com o número da imagem **menos um**: `&i=1499` abre a grade na imagem 1500.
