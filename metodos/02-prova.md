@@ -94,6 +94,18 @@ São três nomes para o pai, mas os filhos cabem numa fila só, e a madrinha é 
 
 *Engana:* fila que encaixa não prova sozinha, porque dois casais com poucos filhos também cabem nela. E a conta apertada também não prova que são dois: a idade da criança no batismo pode estar errada, ainda mais num livro copiado depois. Testado em dezembro de 2026, na imagem: em seis batismos o pai tinha cinco nomes, e a esposa, os padrinhos e a fila indicaram um casal só. Em outro caso, com duas meninas a menos de seis meses uma da outra, a dúvida continua. Dica de [viniciusdsandrade](https://github.com/viniciusdsandrade), no [PR 362](https://github.com/jotage0410/genealogia-brasil/pull/362).
 
+### O nome do pai ou da mãe parece engano? Confira num irmão
+Um registro só dá o nome dos pais uma vez, e o escrivão erra: repete o nome da sogra na linha da mãe, troca o sobrenome, copia do assento de cima. Quando o nome parecer estranho, procure o mesmo casal de pais no registro de **outro filho**, de preferência mais antigo e feito por outra mão.
+
+1. Busque no índice, no mesmo cartório, quem tem aquele pai e aquela mãe: óbitos e casamentos de pessoas com o sobrenome do pai. O irmão mais velho costuma ter casado antes.
+2. Abra a imagem de cada um. O que vale é o nome dos pais escrito ali, não o do índice.
+3. Compare também o lugar onde o irmão morava e a idade. Mesmo casal de pais, mesmo sítio e idades que cabem na mesma mãe: é irmão.
+4. Dois registros de anos distantes, de filhos diferentes, com o mesmo nome para a mãe: o nome está certo. Só o registro do próprio antepassado, repetido em papéis tirados dele (o óbito que cita o casamento na margem, por exemplo), não conta como segunda fonte: o oficial pode ter copiado.
+
+**Exemplo inventado:** no casamento de Rita Curió, de 1931, a mãe dela e a mãe do noivo têm o mesmo nome, e o escrivão refez o assento. Engano? O casamento de Bento Curió, de 1915, no mesmo cartório, dá os mesmos pais, com a mesma mãe. Bento morreu no sítio onde Rita morava. O nome está certo: eram duas mulheres com o mesmo nome.
+
+**Quando engana:** nome de devoção, como "Maria das Dores", repete-se em muitas famílias; sem o lugar ou outro dado, dois casais iguais podem ser dois casais. E nenhum papel junta os irmãos: que são irmãos é conclusão sua, e fica dito assim. Testado em 29/12/2026, num caso, na Paraíba, com os quatro registros lidos na imagem. Dica de [dantba](https://github.com/dantba).
+
 ## Para não trocar de pessoa
 Todos com família inventada.
 
